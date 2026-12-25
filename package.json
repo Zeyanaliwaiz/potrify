@@ -1,0 +1,21 @@
+{
+  "name": "potrify-pakistan-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pakistan-focused art ecommerce storefront and studio dashboard",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.1.0",
+    "multer": "^2.0.0",
+    "dotenv": "^16.4.7"
+  }
+}
